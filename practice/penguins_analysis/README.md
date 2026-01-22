@@ -1,2 +1,2 @@
 # Penguins Analysis
-This analysis uses Seaborn's built-in Penguin dataset. The purpose of this analysis is to explore this data set and gain familiarity with simple data visualization tools.
+This notebook presents a lightweight analysis of the Palmer Penguins dataset, which contains information on penguin species, island location, physical measurements, and sex. The goal is to find relationships between key variables to practice communicating insights through simple visualizations.
